@@ -9,14 +9,18 @@ Je vous donne les étapes de création d'un tel compte à partir de mon adresse 
 Je crée donc le compte chassagnonCerfrance
 
 1. aller sur le site web GITHUB : [Github](https://github.com)
+
 2. Aller siur le bouton SIGNup : début de la procédure pour créer un compte
+
 3. Entrée votre adresse Email de votre choix
 <img width="630" alt="image" src="https://github.com/Arnold7829/CSS/assets/140518918/72bca193-d9a8-4578-aeeb-ad4f22b83f1a">
+
 4. Créer un mot de passe
 <img width="630" alt="image" src="https://github.com/Arnold7829/CSS/assets/140518918/19c3cef5-bd62-47ad-b8f7-8b9c27ca4461">
 
 5. Entrer un username
 <img width="630" alt="image" src="https://github.com/Arnold7829/CSS/assets/140518918/8408ae08-ce14-45af-994e-8b484386e3f3">
+
 6. Ne pas demander à recevoir de Emails promotionnels
 <img width="630" alt="image" src="https://github.com/Arnold7829/CSS/assets/140518918/2e5bb36d-0b9c-42bc-8d6d-a4d474688ee5">
 
