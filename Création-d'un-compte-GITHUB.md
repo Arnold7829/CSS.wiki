@@ -41,4 +41,14 @@ Je crée donc le compte chassagnonCerfrance
 
 **C'est bon, c'est crée**
 
+Maintenant, vous irez sur votre Email et j'aurai envoyé (une fois le compte crée) la participation à la page de la SCEA, comme ici, je propose au compte ChassagnonCerfrance de participer à la page SCEA
+<img width="630" alt="image" src="https://github.com/Arnold7829/CSS/assets/140518918/f57beb75-ec40-432d-b89c-464393c3ad8d">
+
+**Vous pouvez donc essayer de vous connecter à la page ChassagnonCerfrance et voir le début de WIKI que j'y aurai associé**
+
+Merci de me dire si cela fonctionne pour vous, 
+
+Bien cordialement, 
+
+Arnold CHASSAGNON
 
